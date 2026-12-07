@@ -1,6 +1,6 @@
 # Supported Cloud Providers & Hosting Targets
 
-OpsCrew deploys your app to **10 cloud providers**, servers you already own, home hardware, Portainer, serverless static hosts, or shared hosting accounts—using plain infrastructure-as-code in your repository.
+OpsCrew deploys your app to **11 cloud server providers plus AWS, Google Cloud and Azure**, servers you already own, home hardware, Portainer, serverless static hosts, or shared hosting accounts—using plain infrastructure-as-code in your repository.
 
 ---
 

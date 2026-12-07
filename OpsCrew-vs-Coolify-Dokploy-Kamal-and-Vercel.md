@@ -11,13 +11,13 @@ The core architectural difference: **OpsCrew does not run a permanent management
 | Capability | OpsCrew | Coolify / Dokploy | Kamal | Vercel / Render / Heroku |
 | --- | --- | --- | --- | --- |
 | **Control-plane server required** | **No** (runs locally / CI / MCP) | Yes (always-on UI server) | No (CLI over SSH) | Managed by vendor |
-| **Plain IaC & CI/CD in your Git repo** | **Yes** (OpenTofu + GitHub/GitLab/Gitea CI) | Stored in panel database | YAML config only | Platform-managed |
-| **Cloud & hosting targets** | **10 clouds** (Hetzner, DO, AWS, GCP, Azure, etc.) + Own VPS, Portainer, Home, Cloudflare | Any Linux VPS | Any Linux VPS | Vendor cloud only |
-| **Git platforms** | GitHub, GitLab, Gitea, Forgejo | GitHub, GitLab, Gitea | Any Git | GitHub / GitLab |
+| **Plain IaC & CI/CD in your Git repo** | **Yes** (OpenTofu + the Git platform's CI) | Stored in panel database | YAML config only | Platform-managed |
+| **Cloud & hosting targets** | **11 cloud server providers plus AWS, Google Cloud and Azure** (Hetzner, DigitalOcean, Contabo, etc.) + Own VPS, Portainer, Home, Cloudflare | Any Linux VPS | Any Linux VPS | Vendor cloud only |
+| **Git platforms** | GitHub, GitLab, Gitea, Forgejo, Bitbucket, Azure DevOps | GitHub, GitLab, Gitea | Any Git | GitHub / GitLab |
 | **Zero-downtime deploys** | Built-in (`kamal-proxy` + Caddy/nginx) | Built-in | Built-in (`kamal-proxy`) | Built-in |
 | **Server hardening & WireGuard** | Built-in (`fail2ban`, SSH, WireGuard, `opscrew secure`) | Basic | Manual | Managed |
 | **Free repo secret scanner** | Built-in (`npx opscrew scan`) | No | No | No |
-| **Claude Code, Codex & MCP support** | **Native plugins + MCP server** | No | No | Partial |
+| **Claude Code, Codex & MCP support** | **Native plugins + MCP server** | Official MCP servers | No | Official MCP servers (agent plugins for Vercel and Render) |
 | **Vendor lock-in if removed** | **None** (your infra keeps running unchanged) | Medium (panel manages stack) | Low | High |
 | **Pricing** | Free & Apache-2.0 CLI (optional Hosted Dashboard) | Free OSS (self-hosted) | Free MIT | Usage / seat markup |
 
